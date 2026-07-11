@@ -1,14 +1,18 @@
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <!-- ============================================================
     SEO用メタ情報
     ・title / description には主要キーワード（自分磨き・メンズ・比較）を含める
     ・OGP設定でSNSシェア時の見え方も担保
     ============================================================ -->
+
     <title>THE MEN'S COACH｜自分磨き商品を徹底比較するメンズメディア</title>
+    <meta name="google-site-verification" content="aPNXyYqhiNj0j82tZUwCpWvg9mgSUJeX0D5YbWgAzUA" />
     <meta name="description" content="THE MEN'S COACHは、スキンケア・筋トレ・身だしなみなど「自分磨き」に関する商品を実際に使って検証し、楽天・Amazon・eBayの価格を比較して紹介する男性向けメディアです。">
     <meta property="og:title" content="THE MEN'S COACH｜自分磨き商品を徹底比較するメンズメディア">
     <meta property="og:description" content="スキンケア・筋トレ・身だしなみの「自分磨き」商品を実際に検証し、楽天・Amazon・eBayを価格比較して紹介します。">
@@ -17,6 +21,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <script src="enhance.js"></script>
 </head>
 
 <!-- ============================================================
@@ -50,8 +55,8 @@
         <h1>積み重ねが、<br>自分を変える。</h1>
         <p>化粧水からジム用品まで、自分磨きに関わるモノを実際に使って検証、今のトレンドをリサーチした上で購入場所まで提供します。</p>
         <div class="hero-actions">
-        <a href="#blog" class="btn btn-primary">最新記事を読む</a>
-        <a href="#products" class="btn btn-secondary">商品比較を見る</a>
+            <a href="#blog" class="btn btn-primary">最新記事を読む</a>
+            <a href="#products" class="btn btn-secondary">商品一覧を見る</a>
         </div>
     </section>
 
@@ -62,35 +67,36 @@
 
     <div class="wrap">
         <section class="section" id="about">
-        <div class="section-heading">
-            <div class="eyebrow">ABOUT</div>
-            <h2>THE MEN'S COACHとは</h2>
-        </div>
+            <div class="section-heading">
+                <div class="eyebrow">ABOUT</div>
+                <h2>THE MEN'S COACHとは</h2>
+            </div>
 
-        <p class="about-lead">
-            THE MEN'S COACHは、<br>
-            「なんとなく自己流」になりがちな男性の自分磨きを後押しするメディアです。<br>
-            スキンケア・筋トレ・身だしなみなど、迷いやすいジャンルの商品を実際に使用して検証<br>
-            そして、失敗したくないからこそ、皆さんの代わりに徹底リサーチの上、紹介しています。
-        </p>
+            <p class="about-lead">
+                THE MEN'S COACHは、<br>
+                「なんとなく自己流」になりがちな男性の自分磨きを後押しするメディアです。<br>
+                スキンケア・筋トレ・身だしなみなど、迷いやすいジャンルの商品を実際に使用して検証<br>
+                そして、失敗したくないからこそ、皆さんの代わりに徹底リサーチの上、紹介しています。
+            </p>
 
-        <div class="about-pillars">
-            <div class="pillar">
-            <div class="pillar-num">01</div>
-            <h3>肌ケアの土台づくり</h3>
-            <p>スキンケア初心者でも迷わない、必要最低限のケアと商品選びをサポートします。</p>
+            <div class="about-pillars">
+                <div class="pillar">
+                    <div class="pillar-num">01</div>
+                    <h3>肌ケアの土台づくり</h3>
+                    <p>スキンケア初心者でも迷わない、必要最低限のケアと商品選びをサポートします。</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-num">02</div>
+                    <h3>清潔感のある身だしなみ</h3>
+                    <p>香水や服装など、第一印象を左右する部分を具体的に解説します。</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-num">03</div>
+                    <h3>継続できる筋トレ習慣</h3>
+                    <p>三日坊主にならないための後押しを実体験および徹底調査のもと、情報を提供します。<br>
+                    近日中公開予定</p>
+                </div>
             </div>
-            <div class="pillar">
-            <div class="pillar-num">02</div>
-            <h3>継続できる筋トレ習慣</h3>
-            <p>三日坊主にならないための道具選びとトレーニング記録をもとにアドバイスします。</p>
-            </div>
-            <div class="pillar">
-            <div class="pillar-num">03</div>
-            <h3>清潔感のある身だしなみ</h3>
-            <p>香水や服装など、第一印象を左右する部分を具体的に解説します。</p>
-            </div>
-        </div>
         </section>
 
         <!-- ============================================================
@@ -102,45 +108,40 @@
                 ※タイトルは検索されやすい「悩み・疑問形」を意識して作成。
         ============================================================ -->
         <section class="section" id="blog">
-        <div class="section-heading">
-            <div class="eyebrow">BLOG</div>
-            <h2>最近の検証ログ</h2>
-            <p>実際に使って検証した内容を、体験談つきで詳しく解説しています。</p>
-        </div>
+            <div class="section-heading">
+                <div class="eyebrow">BLOG</div>
+                <h2>最近の記事</h2>
+                <p>実際に使って検証した内容を、体験談つきで詳しく解説しています。</p>
+            </div>
 
-        <div class="article-list">
+            <div class="article-list">
+                <!-- article内は、パーツ化されている為、記事を増やす際は再利用可能 -->
 
-            <!-- 記事一覧：1行＝記事1本。hrefの先が個別記事ページ -->
-            <article class="article-item">
-                <span class="article-date num">2026.07.04</span>
-                <h3 class="article-title"><a href="articles/mote-hada.html">モテる肌とは？男性がやるべきスキンケアの基本</a></h3>
-                <span class="article-cat">スキンケア</span>
-            </article>
+                <article class="article-item">
+                    <span class="article-date num">2026.07.04</span>
+                    <h3 class="article-title"><a href="articles/mote-hada.html">モテる肌とは？男性がやるべきスキンケアの基本</a></h3>
+                    <span class="article-cat">スキンケア</span>
+                </article>
 
-            <!-- 以下、記事ページ未作成のため一時的に「#」を設定。
-                同じ要領で articles/フォルダに記事を追加し、hrefを差し替えれば増やせる。 -->
+                <article class="article-item">
+                    <span class="article-date num">2026.07.04</span>
+                    <h3 class="article-title"><a href="articles/protein.html">プロテインはまずい？</a></h3>
+                    <span class="article-cat">プロテイン</span>
+                </article>
 
-            <article class="article-item">
-                <span class="article-date num">2026.07.04</span>
-                <h3 class="article-title"><a href="#">プロテインはまずい？</a></h3>
-                <span class="article-cat">プロテイン</span>
-            </article>
+                <article class="article-item">
+                    <span class="article-date num">2026.07.05</span>
+                    <h3 class="article-title"><a href="articles/shaver.html">ヒゲ脱毛 vs 深剃りシェーバー、結局どっちがいい？</a></h3>
+                    <span class="article-cat">セルフケア</span>
+                </article>
 
-            <article class="article-item">
-                <span class="article-date num">2026.07.04</span>
-                <h3 class="article-title"><a href="#">筋トレはしなくていい？</a></h3>
-                <span class="article-cat">筋トレ</span>
-            </article>
-
-            <article class="article-item">
-                <span class="article-date num">2026.07.05</span>
-                <h3 class="article-title"><a href="#">ヒゲ脱毛 vs 深剃りシェーバー、結局どっちがいい？</a></h3>
-                <span class="article-cat">セルフケア</span>
-            </article>
-
-        </div>
-
-        <p class="section-more"><a href="all-article.html">記事をもっと見る →</a></p>
+                <!-- <article class="article-item">
+                    <span class="article-date num">2026.07.04</span>
+                    <h3 class="article-title"><a href="#">筋トレはしなくていい？</a></h3>
+                    <span class="article-cat">筋トレ</span>
+                </article> -->
+            </div>
+            <p class="section-more"><a href="all-article.html">記事をもっと見る →</a></p>
         </section>
 
         <!-- ============================================================
@@ -155,87 +156,79 @@
             カードを増やしても自動で次の行に折り返されます。
             ================================================================= -->
 
+
         <section class="section" id="products">
-        <div class="section-heading">
-            <div class="eyebrow">PRICE COMPARE</div>
-            <h2>商品比較</h2>
-            <p>実際に使って検証した商品を厳選</p>
-        </div>
+            <div class="section-heading">
+                <div class="eyebrow">PRICE COMPARE</div>
+                <h2>商品比較</h2>
+                <p>実際に使って検証した商品を厳選</p>
+            </div>
 
-        <!-- <div class="cat-line">　あとでここは作り込む。
-            <a href="#products" class="active">すべて</a>
-            <a href="#products">カテゴリ</a>
-            <a href="#products">カテゴリ</a>
-            <a href="#products">カテゴリ</a>
-            <a href="#products">カテゴリ</a>
-        </div> -->
+            <!-- <div class="cat-line">　あとでここは作り込む。
+                <a href="#products" class="active">すべて</a>
+                <a href="#products">カテゴリ</a>
+                <a href="#products">カテゴリ</a>
+                <a href="#products">カテゴリ</a>
+                <a href="#products">カテゴリ</a>
+            </div> -->
 
-        <!-- 商品を追加する場合は、下記のproduct-cardのカード1ブロックをコピーして内容を書き換えるだけでOK。 -->
+            <div class="product-grid">
+            <!-- 商品を追加する場合は、下記のproduct-cardのカード1ブロックをコピーして内容を書き換えるだけでOK。 -->
 
-        <div class="product-grid">
+                    <article class="product-card">
+                        <div class="thumb"><a href="https://a.r10.to/hkpeWY"><img src="images/AESTURA.jpg" alt="AESTURA 保湿"></a></div>
+                        <div class="cat-tag">スキンケア</div>
+                        <h3>AESTURAの保湿</h3>
+                        <!-- <div class="price-rows">
+                            <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
+                            <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div>
+                        </div> -->
+                        <a href="https://a.r10.to/hkpeWY" class="card-link">アイテムの詳細 →</a>
+                    </article>
 
-            <!-- PRODUCT CARD START ============================================ -->
-                <article class="product-card">
-                    <div class="thumb"><a href="https://jp.aestura.com/"><img src="images/AESTURA.jpg" alt="AESTURA 保湿"></a></div>
-                    <div class="cat-tag">スキンケア</div>
-                    <h3>AESTURAの保湿</h3>
-                    <div class="price-rows">
-                        <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
-                        <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
-                        <!-- <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
-                        <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div> -->
-                    </div>
-                    <a href="#" class="card-link">アイテムの詳細を見る →</a>
-                </article>
-                <!-- PRODUCT CARD END ============================================== -->
+                    <article class="product-card">
+                        <div class="thumb"><a href="https://a.r10.to/h5XrWY"><img src="images/KOPEHR.jpg" alt="KOPEHR 化粧水"></a></div>
+                        <div class="cat-tag">スキンケア</div>
+                        <h3>KOPEHRの化粧水スプレー</h3>
+                        <!-- <div class="price-rows">
+                            <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
+                            <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div>
+                        </div> -->
+                        <a href="https://a.r10.to/h5XrWY" class="card-link">アイテムの詳細 →</a>
+                    </article>
 
-                <!-- PRODUCT CARD START ============================================ -->
-                <article class="product-card">
-                    <div class="thumb"><a href="https://coreelle.jp/collections/skin1004_lp?srsltid=AfmBOoqBd9LFoze7pcil7Pn5UmXURIx1an96UsiXm9-lZNOiI3WoQ2kf"><img src="images/KOPEHR.jpg" alt="KOPEHR 化粧水"></a></div>
-                    <div class="cat-tag">スキンケア</div>
-                    <h3>KOPEHRの化粧水スプレー</h3>
-                    <div class="price-rows">
-                        <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
-                        <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
-                        <!-- <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
-                        <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div> -->
-                    </div>
-                    <a href="#" class="card-link">アイテムの詳細を見る →</a>
-                </article>
-                <!-- PRODUCT CARD END ============================================== -->
+                    <article class="product-card">
+                        <div class="thumb"><a href="https://a.r10.to/h56HR6"><img src="images/VITAS.png" alt="VITAS プロテイン"></a></div>
+                        <div class="cat-tag">サプリ</div>
+                        <h3>VITASのプロテイン</h3>
+                        <!-- <div class="price-rows">
+                            <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
+                            <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div>
+                        </div> -->
+                        <a href="https://a.r10.to/h56HR6" class="card-link">アイテムの詳細 →</a>
+                    </article>
 
-                <!-- PRODUCT CARD START ============================================ -->
-                <article class="product-card">
-                    <div class="thumb"><a href="https://vitas.fitness/shop/products/VITAS036_700g"><img src="images/VITAS.png" alt="VITAS プロテイン"></a></div>
-                    <div class="cat-tag">サプリ</div>
-                    <h3>VITASのプロテイン</h3>
-                    <div class="price-rows">
-                        <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
-                        <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
-                        <!-- <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
-                        <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div> -->
-                    </div>
-                    <a href="#" class="card-link">アイテムの詳細を見る →</a>
-                </article>
-                <!-- PRODUCT CARD END ============================================== -->
+                    <article class="product-card">
+                        <div class="thumb"><a href="https://a.r10.to/hPSiUk"><img src="../images/shaver-braun.png" alt="メンズ電動シェーバー"></a></div>
+                        <div class="cat-tag">メンズケア</div>
+                        <h3>メンズ電動シェーバー</h3>
+                        <!-- <div class="price-rows">
+                            <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
+                            <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
+                            <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div>
+                        </div> -->
+                        <a href="https://a.r10.to/hPSiUk" class="card-link">アイテムの詳細 →</a>
+                    </article>
+            </div>
 
-                <!-- PRODUCT CARD START ============================================ -->
-                <article class="product-card">
-                    <div class="thumb"><a href="https://arcteryx.jp/products/gamma-lightweight-hoody-m?variant=50821516853479"><img src="images/アークテリクス.png" alt=""></a></div>
-                    <div class="cat-tag">ウェア</div>
-                    <h3>アークテリクス ジャケット</h3>
-                    <div class="price-rows">
-                        <div class="price-row"><span>楽天</span><span class="amt num">¥ーーー</span></div>
-                        <div class="price-row"><span>公式</span><span class="amt num">¥ーーー</span></div>
-                        <!-- <div class="price-row"><span>Amazon</span><span class="amt num">¥2,580</span></div>
-                        <div class="price-row"><span>eBay</span><span class="amt best num">$16.90</span></div> -->
-                    </div>
-                    <a href="#" class="card-link">アイテムの詳細を見る →</a>
-                </article>
-                <!-- PRODUCT CARD END ============================================== -->
-        </div>
-
-        <p class="section-more"><a href="all-product.html">もっと見る →</a></p>
+            <p class="section-more"><a href="all-product.html">商品をもっと見る →</a></p>
         </section>
 
         <!-- ============================================================
@@ -252,9 +245,9 @@
         </div>
         <p class="contact-lead">最新の検証情報や商品情報は、各SNSでも発信しています。フォローしてお見逃しなく。</p>
         <div class="sns-row">
-            <a href="https://twitter.com/" class="sns-link" target="_blank" rel="noopener noreferrer">Twitter (X) →</a>
-            <a href="https://www.instagram.com/" class="sns-link" target="_blank" rel="noopener noreferrer">Instagram →</a>
-            <a href="https://www.tiktok.com/" class="sns-link" target="_blank" rel="noopener noreferrer">TikTok →</a>
+            <!-- <a href="https://twitter.com/" class="sns-link" target="_blank" rel="noopener noreferrer">Twitter (X) →</a> -->
+            <a href="https://www.instagram.com/themenscoachdot" class="sns-link" target="_blank" rel="noopener noreferrer">Instagram →</a>
+            <!-- <a href="https://www.tiktok.com/" class="sns-link" target="_blank" rel="noopener noreferrer">TikTok →</a> -->
         </div>
         </section>
     </div>
@@ -277,9 +270,9 @@
             </nav>
         </div>
         <div class="footer-sns">
-            <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter (X)</a>
-            <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <!-- <a href="https://twitter.com/" target="_blank" rel="noopener noreferrer">Twitter (X)</a> -->
+            <a href="https://www.instagram.com/themenscoachdot" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <!-- <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">TikTok</a> -->
         </div>
         <p class="disclosure">
             © 2026 THE MEN'S COACH<br>

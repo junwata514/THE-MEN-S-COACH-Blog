@@ -24,7 +24,7 @@
 
 :root {
   /* カラー定義：白・黒・黄色の3色構成（黄色はCTAと価格ハイライトのみに限定使用） */
-  --white: #FFFFFF;
+  --white: #f1efe9;
   --ink: #1A1A1A;
   --gray: #767676;
   --gray-light: #B7B7B7;
